@@ -6,3 +6,6 @@ print(resultado_suma)
 
 resultado_resta = numero1 - numero2
 print(resultado_resta)
+
+resultado_multiplicacion = numero1 * numero2
+print(resultado_multiplicacion)
