@@ -9,3 +9,6 @@ print(resultado_resta)
 
 resultado_multiplicacion = numero1 * numero2
 print(resultado_multiplicacion)
+
+resultado_division = numero1 / numero2
+print(resultado_division)
