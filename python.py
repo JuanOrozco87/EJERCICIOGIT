@@ -1,0 +1,5 @@
+numero1 = 20
+numero2 = 10 
+
+resultado_suma = numero1 + numero2
+print(resultado_suma)
